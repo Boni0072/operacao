@@ -2,12 +2,13 @@
 
 ## Product intent & audience
 
-- Aplicativo web com backend (banco de dados + funções de servidor implantadas); usuário final não especificado ainda.
-- Funções de servidor incluem: criação de usuário, geocodificação reversa e atualização de usuário — sugere app com perfis de usuário e dados de localização/geolocalização.
+- Aplicativo web com backend Supabase (banco de dados + funções de servidor implantadas); usuário final não especificado ainda.
+- Funções de servidor incluem criação de usuário, geocodificação reversa e atualização de usuário — sugere perfis de usuário e uso de localização.
+- O app usa uma tabela `categories` e tem nome padrão **"FieldControl"**, com possibilidade de personalização de marca (nome e logo) salva em storage.
 
 ## Brand personality & voice
 
-- Ainda sem evidências de brand definido.
+- Sem identidade de marca definida pelo usuário; o app exibe nome/logo padrão até personalização via arquivo de configuração no storage.
 
 ## Visual design & UX direction
 
@@ -15,13 +16,15 @@
 
 ## Decisions, constraints & rationale
 
-- Stack: Vite para o frontend; funções de servidor com banco de dados, já implantadas e ativas.
-- Estrutura de projeto: os arquivos do app devem ficar na **raiz do projeto** — o projeto foi importado com caminhos aninhados (Desktop/Programas/OneDrive/...) que impediam o Vite de encontrar o `index.html`; arquivos foram movidos para a raiz e pastas extras removidas.
-- Dependências foram reinstaladas após a reestruturação; o app compila sem erros.
+- Stack: Vite no frontend; backend Supabase com banco de dados e funções de servidor.
+- O projeto correto do Supabase é `gswbhrysmeroxodxbjwp`; um projeto antigo (`vyimljibpdgztcxodetx`) sem as tabelas causou erros 404 — o código foi corrigido para apontar ao projeto atual.
+- Erros 404 na tabela `categories` vieram de uma aba do navegador com versão antiga do app; recarregar a pré-visualização resolve.
+- Ajuste feito: o app só tenta baixar o arquivo de configurações de marca do storage se ele existir, evitando erro 404 inofensivo quando não há personalização salva.
+- Estrutura de projeto: arquivos do app na **raiz do projeto** (importação anterior com caminhos aninhados quebrava o Vite); dependências reinstaladas e app compila sem erros.
 - Ao importar projetos do computador do usuário, evitar caminhos aninhados e arquivos irrelevantes do sistema operacional.
 
 ## Open questions & assumptions
 
-- Suposição: a pré-visualização carrega corretamente após a correção (usuário ainda não confirmou; recarregar a página se aparecer em branco).
+- Suposição: recarregar a pré-visualização elimina os erros de console (usuário ainda não confirmou).
 - Detalhes do produto (finalidade exata, público, identidade visual) ainda desconhecidos.
-- Papel da geocodificação reversa no app ainda não esclarecido.
+- Papel da geocodificação reversa e das categorias no app ainda não esclarecido.

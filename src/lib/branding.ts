@@ -83,6 +83,9 @@ export async function uploadLogo(file: File): Promise<void> {
 
 export async function loadTexts(): Promise<BrandTexts> {
   for (const bucket of CANDIDATE_BUCKETS) {
+    /* só baixa se o arquivo existir, evitando erro 404 no console */
+    const { data: entries } = await supabase.storage.from(bucket).list(FOLDER);
+    if (!entries?.some((entry) => entry.name === 'settings.json')) continue;
     const { data, error } = await supabase.storage.from(bucket).download(SETTINGS_FILE);
     if (error || !data) continue;
     try {
