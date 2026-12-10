@@ -1,0 +1,44 @@
+<project version="4">
+  <component name="GradleLocalSettings">
+    <option name="projectSyncType">
+      <map>
+        <entry key="$PROJECT_DIR$" value="RE_IMPORT" />
+      </map>
+    </option>
+  </component>
+  <component name="RestoreUpdateTree"><![CDATA[{}]]></component>
+  <component name="StoredSessionsInfoStore">
+    <option name="sessions">
+      <list>
+        <SessionInfoState>
+          <option name="id" value="20251126-034728-0bf9e49b-96f2-497c-a7f4-44d2302b362b" />
+          <option name="lastUpdateTimestamp" value="1764139648332" />
+          <option name="responseMode" value="Chat" />
+          <option name="title" value="New Chat Session" />
+          <option name="user" value="guest" />
+        </SessionInfoState>
+        <SessionInfoState>
+          <option name="id" value="20251126-034728-1359854c-735a-490f-b7e4-45efaeac24e0" />
+          <option name="lastUpdateTimestamp" value="1764139648358" />
+          <option name="responseMode" value="Chat" />
+          <option name="title" value="New Chat Session" />
+          <option name="user" value="ander.fj100@gmail.com" />
+        </SessionInfoState>
+        <SessionInfoState>
+          <option name="id" value="20251126-034730-5953cf3a-28bc-4980-bdb3-90b45e7c735a" />
+          <option name="lastUpdateTimestamp" value="1764139650462" />
+          <option name="responseMode" value="Agent" />
+          <option name="title" value="New Agent Session" />
+          <option name="user" value="guest" />
+        </SessionInfoState>
+        <SessionInfoState>
+          <option name="id" value="20251126-034730-ab22720f-5700-4e5b-94c1-b3083a8ce7c9" />
+          <option name="lastUpdateTimestamp" value="1764139650464" />
+          <option name="responseMode" value="Agent" />
+          <option name="title" value="New Agent Session" />
+          <option name="user" value="ander.fj100@gmail.com" />
+        </SessionInfoState>
+      </list>
+    </option>
+  </component>
+</project>
