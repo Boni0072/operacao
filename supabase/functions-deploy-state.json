@@ -1,0 +1,17 @@
+{
+  "projectId": "73569721",
+  "functions": {
+    "create-user": {
+      "hasChanged": false,
+      "hash": "8bbffcd9dd11c00ad01b34e4616266b25152d7e4c25dfbd751b86980c525e05c"
+    },
+    "reverse-geocode": {
+      "hasChanged": false,
+      "hash": "b8bf990f91eca9d8bbfe89cc86ce201e33f8283c45299af15b0e77ae2044d856"
+    },
+    "update-user": {
+      "hasChanged": false,
+      "hash": "353a824702a914d3701abf36246e079a43b0214ebe6454fddd199262e63cbc25"
+    }
+  }
+}
